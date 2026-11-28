@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="my">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#513A2E" />
+    <meta
+      name="description"
+      content="ကိုယ်တို့နှစ်ယောက်ရဲ့ အမှတ်တရလေးတွေကို သိမ်းထားတဲ့ ကိုယ်ပိုင်မှတ်တမ်းစာအုပ်။"
+    />
+    <title>ကိုယ်တို့နှစ်ယောက်ရဲ့ အမှတ်တရစာအုပ်</title>
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page-grain" aria-hidden="true"></div>
+
+    <svg class="svg-definitions" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="kan-daw-flower" viewBox="0 0 64 64">
+        <g fill="#fffdf6" stroke="#e4d7bf" stroke-width="0.8">
+          <g id="kan-daw-petal">
+            <path d="M31.8 32.8C27.1 27.1 21.3 18.5 24.7 8.2c1.4-4.1 5.8-5.1 8.1-1.6 6.1 9.1 2.6 19.5.2 26.2Z" />
+            <path d="M31.7 30.1c-1.9-7.5-2.7-15.3.8-21.4" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="0.7" opacity="0.8" />
+          </g>
+          <use href="#kan-daw-petal" transform="rotate(72 32 32)" />
+          <use href="#kan-daw-petal" transform="rotate(144 32 32)" />
+          <use href="#kan-daw-petal" transform="rotate(216 32 32)" />
+          <use href="#kan-daw-petal" transform="rotate(288 32 32)" />
+        </g>
+        <circle cx="32" cy="32" r="5.6" fill="#dfb95d" />
+        <circle cx="32" cy="32" r="3.1" fill="#f3d982" />
+        <g fill="#c9993f">
+          <circle cx="30.3" cy="30.4" r="0.8" />
+          <circle cx="33.5" cy="30.8" r="0.7" />
+          <circle cx="31.8" cy="33.4" r="0.8" />
+          <circle cx="34.2" cy="33.2" r="0.6" />
+        </g>
+      </symbol>
+      <symbol id="timeline-kan-daw-petal" viewBox="0 0 100 100">
+        <path
+          d="M47 54C40 47 24 34 23 20c-1-11 8-17 18-11 12 7 15 26 12 45-1 4-3 5-6 0Z"
+          fill="#fffdf7"
+          stroke="#ded2bd"
+          stroke-width="1.1"
+          stroke-linejoin="round"
+        />
+        <path d="M49 51C46 39 40 25 36 13" fill="none" stroke="#d8cbb5" stroke-width="0.8" opacity="0.55" />
+      </symbol>
+      <symbol id="anniversary-kan-daw-flower" viewBox="0 0 100 100">
+        <use href="#timeline-kan-daw-petal" />
+        <use href="#timeline-kan-daw-petal" transform="rotate(90 50 50)" />
+        <use href="#timeline-kan-daw-petal" transform="rotate(180 50 50)" />
+        <use href="#timeline-kan-daw-petal" transform="rotate(270 50 50)" />
+        <circle cx="50" cy="50" r="10" fill="#dfb95d" />
+        <circle cx="50" cy="50" r="5.5" fill="#f3d982" />
+        <g fill="#c9993f">
+          <circle cx="46.5" cy="47" r="1.5" />
+          <circle cx="53.5" cy="47.5" r="1.4" />
+          <circle cx="48" cy="53.5" r="1.4" />
+          <circle cx="54" cy="53" r="1.2" />
+        </g>
+      </symbol>
+    </svg>
+
+    <section class="envelope-intro" id="envelope-intro" aria-labelledby="envelope-instruction">
+      <button
+        class="envelope__button"
+        id="envelope-trigger"
+        type="button"
+        aria-label="စာအိတ်လေးကို ဖွင့်ကြည့်ပါ"
+        aria-controls="main-content"
+        aria-expanded="false"
+      >
+        <svg class="envelope__art" viewBox="0 0 240 190" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="envelope-paper" x1="0" x2="1" y1="0" y2="1">
+              <stop offset="0" stop-color="#fffaf0" />
+              <stop offset="1" stop-color="#e9d8bd" />
+            </linearGradient>
+            <linearGradient id="envelope-flap" x1="0" x2="0.9" y1="0" y2="1">
+              <stop offset="0" stop-color="#f8efdf" />
+              <stop offset="1" stop-color="#e4d1b3" />
+            </linearGradient>
+          </defs>
+          <ellipse cx="120" cy="153" rx="76" ry="9" fill="#816a53" opacity="0.09" />
+          <rect x="28" y="46" width="184" height="103" rx="4" fill="url(#envelope-paper)" stroke="#bfa98a" stroke-width="1.2" />
+          <g class="envelope__letter">
+            <path d="M68 73h104v83H68z" fill="#fffdf7" stroke="#d7c6aa" stroke-width="1" />
+            <path d="M83 91h74M83 98h57" stroke="#e1d4c0" stroke-width="1" />
+            <use href="#kan-daw-flower" x="101" y="104" width="38" height="38" />
+          </g>
+          <path d="M29 48 120 111 211 48" fill="#f1e4d0" stroke="#c9b394" stroke-width="1" />
+          <path d="m29 147 66-55 25 19 25-19 66 55" fill="#ead9c0" stroke="#c7b091" stroke-width="1" />
+          <path d="m31 146 66-54M209 146l-66-54" fill="none" stroke="#d2bea0" stroke-width="0.8" />
+          <path d="M44 125c7-8 12-15 16-25m-8 16-10-2m15-5 8-8m102 24c-7-8-12-15-16-25m8 16 10-2m-15-5-8-8" fill="none" stroke="#a88e6e" stroke-width="1" stroke-linecap="round" opacity="0.58" />
+          <use href="#kan-daw-flower" x="48" y="89" width="18" height="18" opacity="0.88" />
+          <use href="#kan-daw-flower" x="174" y="89" width="18" height="18" opacity="0.88" />
+          <g class="envelope__flap">
+            <path d="M29 48 120 112 211 48" fill="url(#envelope-flap)" stroke="#bfa98a" stroke-width="1.2" stroke-linejoin="round" />
+            <path d="m44 51 76 54 76-54" fill="none" stroke="#fffaf0" stroke-width="0.9" opacity="0.8" />
+          </g>
+        </svg>
+      </button>
+      <p class="envelope__instruction" id="envelope-instruction" lang="my">စာအိတ်လေးကို ဖွင့်ကြည့်ပါ ♡</p>
+    </section>
+
+    <div class="flower-field" id="flower-field" aria-hidden="true">
+      <canvas class="flower-canvas" id="flower-canvas"></canvas>
+    </div>
+
+    <div class="journal-site" id="journal-site">
+      <a class="skip-link" href="#welcome">အစစာမျက်နှာကို သွားရန်</a>
+
+      <header class="opening" id="welcome">
+      <div class="opening__content">
+        <h1 data-content="openingTitle">ဆရာမကြီးရေ...</h1>
+        <p class="opening__subtitle" data-content="openingSubtitle" lang="my">
+          ကိုယ်တို့နှစ်ယောက်ရဲ့ အမှတ်တရလေးတွေကို<br />တစ်နေရာတည်းမှာ သိမ်းထားချင်လို့ပါ။
+        </p>
+        <div class="opening__anniversary">
+          <svg class="opening__anniversary-vine" viewBox="0 0 640 190" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <path d="M22 148C4 130 8 91 22 70 35 50 9 29 24 14 42-4 62 9 82 18 104 27 128 16 154 12 190 6 213 17 246 16 280 15 306 6 338 13 372 19 394 12 421 10 457 7 487 20 520 18 546 16 558 5 578 12 600 19 601 45 618 70 634 94 632 129 618 148 590 164 556 158 522 168 486 178 445 158 407 166 371 174 337 158 300 166 262 174 227 159 190 166 150 174 110 157 72 165 49 160 33 155 22 148" fill="none" stroke="#477a45" stroke-width="4" stroke-linecap="round" />
+            <path d="M22 70C5 59 3 44 8 30M22 70C4 76 1 90 8 102M618 70C635 59 637 44 632 30M618 70C636 76 639 90 632 102M82 18C75 7 65 4 55 5M520 18C530 6 542 4 552 7M72 165C65 179 69 187 82 190M522 168C530 182 542 187 556 180" fill="none" stroke="#68945b" stroke-width="2.4" stroke-linecap="round" />
+            <g fill="#91ad78" stroke="#477a45" stroke-width="1.4">
+              <ellipse cx="17" cy="47" rx="8" ry="17" transform="rotate(-42 17 47)" />
+              <ellipse cx="23" cy="89" rx="8" ry="17" transform="rotate(48 23 89)" />
+              <ellipse cx="15" cy="119" rx="8" ry="17" transform="rotate(-25 15 119)" />
+              <ellipse cx="151" cy="2" rx="8" ry="17" transform="rotate(-25 151 2)" />
+              <ellipse cx="292" cy="0" rx="8" ry="17" transform="rotate(46 292 0)" />
+              <ellipse cx="442" cy="1" rx="8" ry="17" transform="rotate(-38 442 1)" />
+              <ellipse cx="619" cy="47" rx="8" ry="17" transform="rotate(38 619 47)" />
+              <ellipse cx="620" cy="89" rx="8" ry="17" transform="rotate(-46 620 89)" />
+              <ellipse cx="624" cy="124" rx="8" ry="17" transform="rotate(37 624 124)" />
+              <ellipse cx="146" cy="169" rx="8" ry="17" transform="rotate(37 146 169)" />
+              <ellipse cx="493" cy="169" rx="8" ry="17" transform="rotate(-42 493 169)" />
+            </g>
+            <g fill="#91ad78" stroke="#477a45" stroke-width="1.3">
+              <path d="M7 38c-6-12-2-21 8-26 7 11 4 20-8 26Z" />
+              <path d="M318 9c-5-11-2-19 8-24 7 10 4 18-8 24Z" />
+              <path d="M621 153c-6-12-2-21 8-26 7 11 4 20-8 26Z" />
+            </g>
+            <use href="#anniversary-kan-daw-flower" x="-26" y="99" width="38" height="38" />
+            <use href="#anniversary-kan-daw-flower" x="628" y="97" width="40" height="40" />
+          </svg>
+          <time class="opening__date" data-content="anniversaryDate" datetime="2026-12-01">
+            01 DECEMBER 2026
+          </time>
+          <p class="opening__anniversary-subtitle" data-content="anniversarySubtitle" lang="my">
+            ကိုယ်တို့ရဲ့ ပထမဆုံးတစ်လပြည့်နေ့ ♡
+          </p>
+          <div class="opening__flower-secrets" id="opening-flower-secrets" role="group" aria-label="ပန်းလေးတွေထဲက လျှို့ဝှက်စာများ"></div>
+        </div>
+        <button class="button button--opening" id="open-story" type="button" aria-controls="our-story" aria-expanded="false">
+          <span data-content="openStoryLabel">အမှတ်တရများကို ဖတ်ရန်</span>
+          <span class="button__arrow" aria-hidden="true">→</span>
+        </button>
+      </div>
+      <div class="opening__petals" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i>
+      </div>
+      </header>
+
+      <div class="music-control" id="music-control" data-state="waiting" aria-label="နောက်ခံတေးဂီတ">
+      <span class="music-control__pulse" aria-hidden="true"><i></i><i></i><i></i></span>
+      <button class="music-control__toggle" id="music-toggle" type="button" aria-label="နောက်ခံတေးဂီတ ဖွင့်ရန်" disabled>
+        <span class="music-control__icon" aria-hidden="true">♪</span>
+        <span class="music-control__label">တေးဂီတ</span>
+      </button>
+      <button class="music-control__mute" id="music-mute" type="button" aria-label="တေးဂီတ အသံပိတ်ရန်" aria-pressed="false" disabled>
+        <span aria-hidden="true">◌</span>
+      </button>
+      <span class="sr-only" id="music-status" role="status" aria-live="polite"></span>
+      </div>
+
+      <main class="storybook" id="main-content">
+      <section class="section section--story" id="our-story" aria-labelledby="story-heading">
+        <div class="section__inner">
+          <div class="section-heading reveal-on-scroll">
+            <p class="eyebrow">အမှတ်တရစာမျက်နှာ</p>
+            <h2 id="story-heading">ကိုယ်တို့ရဲ့ အမှတ်တရများ</h2>
+            <p class="section-heading__copy">
+              စကားစပြောခဲ့တဲ့နေ့လေးကနေ<br />အဖြေရခဲ့တဲ့နေ့လေးအထိ...
+            </p>
+          </div>
+
+          <div class="timeline-garden" id="timeline-garden">
+            <svg class="timeline-botanical" id="timeline-botanical" aria-hidden="true" focusable="false"></svg>
+            <ol class="timeline" id="timeline-list" aria-label="ကိုယ်တို့ရဲ့ အမှတ်တရနေ့စွဲများ">
+              <!-- Timeline memories are added from js/content.js -->
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--gallery" id="gallery" aria-labelledby="gallery-heading">
+        <div class="section__inner">
+          <div class="section-heading section-heading--left reveal-on-scroll">
+            <p class="eyebrow">ဓာတ်ပုံစာမျက်နှာ</p>
+            <h2 id="gallery-heading">ဓာတ်ပုံလေးတွေ</h2>
+            <p class="section-heading__copy" id="gallery-intro">
+              ကိုယ်တိုင်ရွေးထားတဲ့ ဓာတ်ပုံလေးတွေကို ဒီမှာ ထည့်ထားလို့ရတယ်။
+            </p>
+          </div>
+          <div class="gallery-grid" id="gallery-grid" aria-live="polite">
+            <!-- Photo cards are added from js/content.js -->
+          </div>
+          <p class="gallery-note reveal-on-scroll">ဓာတ်ပုံကို နှိပ်ပြီး ပိုကြီးကြည့်လို့ရတယ်။</p>
+        </div>
+      </section>
+
+      <section class="section section--treasures" id="treasures" aria-labelledby="treasures-heading">
+        <div class="section__inner">
+          <div class="section-heading reveal-on-scroll">
+            <p class="eyebrow">သိမ်းထားတဲ့ မှတ်စုလေးတွေ</p>
+            <h2 id="treasures-heading">မမေ့နိုင်တဲ့ အသေးစိတ်လေးတွေ</h2>
+            <p class="section-heading__copy" id="treasures-intro">
+              ကိုယ်မှတ်မိနေတဲ့ အသေးစိတ်လေးတွေကို ဒီမှာ သိမ်းထားတယ်...
+            </p>
+          </div>
+          <div class="memory-wall reveal-on-scroll" id="memory-wall">
+            <svg class="memory-wall__botanical memory-wall__botanical--left" viewBox="0 0 160 160" aria-hidden="true" focusable="false">
+              <path d="M10 151C44 126 36 96 65 79S96 43 139 13" fill="none" stroke="#71845b" stroke-width="2.2" stroke-linecap="round" />
+              <path d="M34 128c-17-1-25-10-24-20 13-1 22 5 24 20Zm18-21c-1-17 7-25 17-26 3 12-2 21-17 26Zm17-22c-16-5-21-15-17-25 12 3 19 11 17 25Zm20-24c1-16 10-23 20-22 1 12-5 20-20 22Zm19-20c-11-12-10-24-2-31 10 8 12 18 2 31Z" fill="#84966b" opacity=".8" />
+              <use href="#anniversary-kan-daw-flower" x="6" y="9" width="31" height="31" />
+              <use href="#anniversary-kan-daw-flower" x="105" y="102" width="23" height="23" />
+            </svg>
+            <svg class="memory-wall__botanical memory-wall__botanical--right" viewBox="0 0 160 160" aria-hidden="true" focusable="false">
+              <path d="M10 151C44 126 36 96 65 79S96 43 139 13" fill="none" stroke="#71845b" stroke-width="2.2" stroke-linecap="round" />
+              <path d="M34 128c-17-1-25-10-24-20 13-1 22 5 24 20Zm18-21c-1-17 7-25 17-26 3 12-2 21-17 26Zm17-22c-16-5-21-15-17-25 12 3 19 11 17 25Zm20-24c1-16 10-23 20-22 1 12-5 20-20 22Zm19-20c-11-12-10-24-2-31 10 8 12 18 2 31Z" fill="#84966b" opacity=".8" />
+              <use href="#anniversary-kan-daw-flower" x="6" y="9" width="31" height="31" />
+              <use href="#anniversary-kan-daw-flower" x="105" y="102" width="23" height="23" />
+            </svg>
+            <span class="memory-wall__petal memory-wall__petal--one" aria-hidden="true"></span>
+            <span class="memory-wall__petal memory-wall__petal--two" aria-hidden="true"></span>
+            <div class="treasure-notes" id="treasure-notes">
+              <!-- Exactly three personal notes are added from js/content.js -->
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--music-memories" id="music-memories" aria-labelledby="music-gift-heading">
+        <div class="music-room" aria-hidden="true">
+          <span class="music-room__sun"></span>
+          <span class="music-room__vine music-room__vine--left"></span>
+          <span class="music-room__vine music-room__vine--right"></span>
+          <span class="music-room__flower music-room__flower--left"></span>
+          <span class="music-room__flower music-room__flower--right"></span>
+        </div>
+        <div class="music-gift-screen" id="music-gift-screen">
+          <svg class="music-gift-screen__flower" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+            <use href="#anniversary-kan-daw-flower" />
+          </svg>
+          <h2 id="music-gift-heading" tabindex="-1">ဆရာမကြီးအတွက် လက်ဆောင်</h2>
+          <p class="music-gift-screen__description">ကိုယ်ပေးချင်တဲ့ လက်ဆောင်လေးတစ်ခုရှိတယ်...</p>
+          <form class="music-gift-form" id="music-gift-form" novalidate>
+            <p class="music-gift-form__instruction" id="music-gift-instruction">
+              Password လေးထည့်ပြီး ဖွင့်ကြည့်ပါနော် ♡
+            </p>
+            <label class="sr-only" for="music-gift-password">Password ထည့်ရန်</label>
+            <div class="music-gift-form__field">
+              <input
+                id="music-gift-password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+                aria-describedby="music-gift-instruction"
+                required
+              />
+              <button
+                class="music-gift-form__visibility"
+                id="music-gift-password-visibility"
+                type="button"
+                aria-label="Password ကို ပြရန်"
+                aria-controls="music-gift-password"
+                aria-pressed="false"
+              >
+                ပြရန်
+              </button>
+            </div>
+            <p class="music-gift-form__error" id="music-gift-error" role="alert" hidden>
+              Password မှားနေတယ်နော်။ ပြန်စမ်းကြည့်ပါဦး။
+            </p>
+            <button class="music-gift-form__submit" type="submit">လက်ဆောင်ဖွင့်ကြည့်ရန်</button>
+          </form>
+        </div>
+
+        <div class="music-experience" id="music-experience" aria-hidden="true" inert hidden>
+          <div class="cassette-panel">
+            <header class="cassette-panel__heading">
+              <p class="cassette-panel__label">FOR MY ဆရာမကြီး</p>
+              <h2 id="music-memories-heading" tabindex="-1">ကိုယ်တို့ရဲ့ သီချင်းလေးတွေ</h2>
+              <p>သီချင်းလေးတွေမှာလည်း အမှတ်တရတွေရှိတယ်...</p>
+            </header>
+
+            <div class="cassette" id="cassette-player" data-playing="false" aria-label="သီချင်း cassette">
+              <div class="cassette__flower cassette__flower--one" aria-hidden="true"></div>
+              <div class="cassette__flower cassette__flower--two" aria-hidden="true"></div>
+              <div class="cassette__label">
+                <span class="cassette__label-small">MEMORY TAPE</span>
+                <strong class="cassette__song-title" id="cassette-song-title">သီချင်းအမည်</strong>
+              </div>
+              <div class="cassette__window">
+                <div class="cassette__reel cassette__reel--left" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+                <div class="cassette__tape" aria-hidden="true"></div>
+                <div class="cassette__reel cassette__reel--right" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="cassette__screw cassette__screw--one" aria-hidden="true"></div>
+              <div class="cassette__screw cassette__screw--two" aria-hidden="true"></div>
+              <div class="cassette__screw cassette__screw--three" aria-hidden="true"></div>
+              <div class="cassette__screw cassette__screw--four" aria-hidden="true"></div>
+            </div>
+
+            <div class="music-memory-layout">
+              <div class="music-song-list" id="music-song-list" aria-label="သီချင်းများ"></div>
+              <aside class="music-memory-note" aria-live="polite">
+                <p class="music-memory-note__heading">အမှတ်တရလေး</p>
+                <p id="music-memory-text">[ဒီနေရာမှာ ကိုယ်တိုင်ရေးရန်]</p>
+              </aside>
+            </div>
+            <div class="music-dedication">
+              <svg class="music-dedication__flower" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                <use href="#anniversary-kan-daw-flower" />
+              </svg>
+              <p class="music-dedication__heading">ပြီးတော့... ကိုယ်ပြောချင်တာလေးတစ်ခုရှိသေးတယ်</p>
+              <p class="music-dedication__text" id="music-dedication-text"></p>
+            </div>
+          </div>
+          <button class="music-experience__back" id="music-gift-back" type="button" aria-controls="music-gift-screen">
+            အရင်စာမျက်နှာကို ပြန်သွားရန်
+          </button>
+        </div>
+      </section>
+      </main>
+
+      <footer class="site-footer">
+      <p>ကိုယ်တို့ရဲ့ အမှတ်တရလေးတွေကို စုထားတာပါ။</p>
+      <button type="button" id="back-to-cover" class="site-footer__back">အစကို ပြန်သွားရန် ↑</button>
+      </footer>
+    </div>
+
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lightbox-caption">
+      <button class="lightbox__close" id="lightbox-close" type="button" aria-label="ဓာတ်ပုံကို ပိတ်ရန်">×</button>
+      <figure class="lightbox__figure">
+        <img class="lightbox__image" id="lightbox-image" alt="" />
+        <div class="lightbox__placeholder" id="lightbox-placeholder" hidden aria-hidden="true">
+          <span>ဓာတ်ပုံ မထည့်ရသေးပါ</span>
+        </div>
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+    </dialog>
+
+    <audio id="background-music" preload="none" loop></audio>
+
+    <script src="js/content.js" defer></script>
+    <script src="js/script.js" defer></script>
+  </body>
+</html>
